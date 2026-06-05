@@ -1,0 +1,8 @@
+﻿streamlit
+librosa
+numpy
+scikit-learn
+imbalanced-learn
+joblib
+soundfile
+audioread
